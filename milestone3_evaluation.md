@@ -2,15 +2,15 @@
 
 **Submission checklist:**
 
-1. Submit softcopy (PDF) with signature via Canvas by Milestone 1 date (September 28th).
+1. Submit softcopy (PDF) with signature via Canvas by Milestone 3 date (September 30th).
 2. Ask your Advisor to submit scores with signature to Dr. Chan.
-3. Post softcopy (PDF) on your project website (https://covidwav.io).
+3. Post softcopy (PDF) on your project website
 
 > Sections 9 and 10 of the official form (client meetings and client feedback) are omitted: this project has no separate client — the faculty advisor serves as the client contact.
 
 ---
 
-# 1. Project Title, Team Members
+## 1. Project Title, Team Members
 
 **Project Title:** Covid-19 Detection
 
@@ -64,19 +64,19 @@ We retrained all three architectures across 5 folds, giving 15 fold runs, then e
 
 **Drew Quashie**
 
-<!-- TODO: add Drew Quashie's milestone 3 contribution paragraph -->
+Led the stage 1 redesign and the operating-point tuning. The two-stage cascade routed COVID recordings to healthy before the second stage could see them, so it was replaced with a single CORAL ordinal model that predicts low, medium, and high risk through cumulative logits and learned biases. Rebuilt the base convolution block with a 1x1 expansion before the depthwise convolution and added spatial attention, then added the projected skip path in `_branch_and_skips` and `_res_forward` so each CNN stage adds its input back through a ReLU6 residual outside the block. Swept the two CORAL thresholds on validation rather than using the 0.5 defaults, then built the weighted ensemble from 10 checkpoints and tuned its thresholds on the same validation set to 0.50 and 0.30. The tuned ensemble reached test macro F1 0.3669, high-risk recall 0.3115, and macro AUC 0.5836, and the default and tuned operating points are both reported with their accuracy and rank MAE so the recall gain stays readable against its cost.
 
 **Amanda Ogbonna**
 
-<!-- TODO: add Amanda Ogbonna's milestone 3 contribution paragraph -->
+Worked on preprocessing and rebalancing. Added spectral contrast as a third channel in `SpectMFCCPipeline` alongside mel and MFCC, and moved evaluation to 5-fold `StratifiedGroupKFold` over source recording so segments from one recording cannot land in both training and validation. Set SpecAugment to two frequency masks and two time masks per sample, with time stretching left off to keep the time dimension fixed for ragged-batch collation. Implemented the rebalancing levers: mixup at Beta(0.25) in the 15 CV folds and 0.2 in the four augmentation arms, `WeightedRandomSampler` with inverse-class-count weights, and `BCEWithLogitsLoss` on the ordinal targets. `coral_pos_weights` was also implemented and unit-tested. Every setting was run through the same recording-level splits.
 
 **Loleyi Oluwatomisin**
 
-<!-- TODO: add Loleyi Oluwatomisin's milestone 3 contribution paragraph -->
+Handled the retraining and evaluation runs that fed the ensemble. Trained all three architectures across 5 folds, giving 15 fold runs, and evaluated the best checkpoint per model on the 1,156-recording test set. The best-val-F1-fold results are recorded in `tables_3class/best_f1_fold_test_eval.csv`: macro F1 0.3166 for the default CNN, 0.3169 for the branched model, and 0.3214 for ResNet50. Those checkpoints were combined into the 10-checkpoint weighted ensemble, and per-model thresholds were also chosen on validation OOF so the tuned operating points could be checked against the defaults on the same split.
 
 **Richard Alonso Garcia**
 
-<!-- TODO: add Richard Alonso Garcia's milestone 3 contribution paragraph -->
+Handled the data-source evaluation. Surveyed the public cough corpora against licensing, recording quality, and label overlap with the healthy, symptomatic, and COVID classes, then kept the current corpus. The re-review of CoughVid found only 32 of 581 symptomatic recordings confirmed COVID-positive by physicians, so the symptomatic labels in those datasets reflect self-reported symptoms rather than acoustics, and adding them would have increased the count without improving the class. Checked the recording-level cross-validation pool of 10,682 recordings and the held-out set of 1,156, and used YAMNet as a cough-quality filter on the existing audio rather than as a source of new samples.
 
 ## 7. Plan for the next Milestone (task matrix) — Milestone 4
 

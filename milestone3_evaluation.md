@@ -32,11 +32,11 @@ Client is Faculty Advisor; Dr. Zahra Nematzadeh (znematzadeh@fit.edu) — Facult
 
 | Task | Completion % | Drew Quashie | Amanda Ogbonna | Loleyi Oluwatomisin | Richard Alonso Garcia | To do |
 | --- | --- | --- | --- | --- | --- | --- |
-| Evaluate and integrate additional data sources to grow the training set | 100% | x | x | x | x | Record the decision to keep the current corpus; revisit only with reliably labeled sick audio |
-| Improve preprocessing and feature extraction for the cascade models | 100% | x | x | x | x | Add YAMNet embeddings and test longer samples |
-| Rebalance the training data and revisit the class-weighting strategy | 90% | x | x | x | x | Re-check rebalancing under recording-level CV before adopting it |
-| Refine stage 1 of the cascade: thresholds, architecture, and sick-class recall | 100% | x | x | x | x | Carry the tuned CORAL thresholds into the backend gate |
-| Retrain and re-evaluate the full cascade at the improved operating point | 95% | x | x | x | x | Re-run the ensemble evaluation after the embedding and window-length changes |
+| Evaluate and integrate additional data sources to grow the training set | 100% | 25% | 25% | 25% | 25% | Record the decision to keep the current corpus; revisit only with reliably labeled sick audio |
+| Improve preprocessing and feature extraction for the cascade models | 100% | 25% | 25% | 25% | 25% | Add YAMNet embeddings and test longer samples |
+| Rebalance the training data and revisit the class-weighting strategy | 90% | 30% | 20% | 20% | 20% | Re-check rebalancing under recording-level CV before adopting it |
+| Refine stage 1 of the cascade: thresholds, architecture, and sick-class recall | 100% | 25% | 25% | 25% | 25% | Carry the tuned CORAL thresholds into the backend gate |
+| Retrain and re-evaluate the full cascade at the improved operating point | 95% | 35% | 20% | 20% | 20% | Re-run the ensemble evaluation after the embedding and window-length changes |
 
 ## 5. Discussion (at least a paragraph) of each accomplished task (and obstacles) for the current Milestone
 

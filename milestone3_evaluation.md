@@ -111,27 +111,34 @@ This milestone left several parallel experiment paths in the notebooks and modul
 
 ## 12. Faculty Advisor feedback on each task for the current Milestone
 
-**Train & Fine-Tune CNN Models & Transfer Learning Architectures**
+**Evaluate and Integrate Additional Data Sources**
 <br>
 <br>
 <br>
 
 <!-- Faculty Advisor feedback -->
 
-**Initial Model Evaluation & Performance Reports**
+**Improve Preprocessing and Feature Extraction for the Cascade Models**
 <br>
 <br>
 <br>
 <!-- Faculty Advisor feedback -->
 
-**Develop FastAPI Backend Endpoints**
+**Rebalance the Training Data and Revisit the Class-weighting Strategy**
 <br>
 <br>
 <br>
 
 <!-- Faculty Advisor feedback -->
 
-**Build React Web UI Components for Prediction Results and Risk Feedback**
+**Refine Stage 1 of the Cascade**
+<br>
+<br>
+<br>
+
+<!-- Faculty Advisor feedback -->
+
+**Retrain and Re-evaluate the Full Cascade**
 <br>
 <br>
 <br>

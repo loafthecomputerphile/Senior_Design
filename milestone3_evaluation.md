@@ -82,10 +82,10 @@ Handled the data-source evaluation. Surveyed the public cough corpora against li
 
 | Task | Drew Quashie | Amanda Ogbonna | Loleyi Oluwatomisin | Richard Alonso Garcia |
 | --- | --- | --- | --- | --- |
-| Add medical embeddings (YAMNet) as a new input to our networks | x | x | x | x |
-| Train and evaluate on longer samples of data | x | x | x | x |
-| Continue work on the backend | x | x | x | x |
-| Clean up the codebase | x | x | x | x |
+| Add medical embeddings (YAMNet) as a new input to our networks | 50% |  | 50%  |  |
+| Train and evaluate on longer samples of data | 33.33% | 33.33% |  | 33.33% |
+| Continue work on the backend |  | 50%  |  | 50%  |
+| Clean up the codebase | 33.33% |  | 33.33% | 33.33% |
 
 ## 8. Discussion (at least a paragraph) of each planned task for the next Milestone
 
@@ -107,23 +107,34 @@ This milestone left several parallel experiment paths in the notebooks and modul
 
 ## 11. Date(s) of meeting(s) with Faculty Advisor during the current milestone
 
-<!-- TODO: add faculty advisor meeting dates -->
+- November 12th
 
 ## 12. Faculty Advisor feedback on each task for the current Milestone
 
 **Train & Fine-Tune CNN Models & Transfer Learning Architectures**
+<br>
+<br>
+<br>
 
 <!-- Faculty Advisor feedback -->
 
 **Initial Model Evaluation & Performance Reports**
-
+<br>
+<br>
+<br>
 <!-- Faculty Advisor feedback -->
 
 **Develop FastAPI Backend Endpoints**
+<br>
+<br>
+<br>
 
 <!-- Faculty Advisor feedback -->
 
 **Build React Web UI Components for Prediction Results and Risk Feedback**
+<br>
+<br>
+<br>
 
 <!-- Faculty Advisor feedback -->
 
